@@ -2,7 +2,6 @@
 (function() {
   "use strict";
 
-
   const select = (el, all = false) => {
     el = el.trim()
     if (all) {
@@ -11,7 +10,6 @@
       return document.querySelector(el)
     }
   }
-
 
   const on = (type, el, listener, all = false) => {
     let selectEl = select(el, all)
@@ -24,11 +22,9 @@
     }
   }
 
-
   const onscroll = (el, listener) => {
     el.addEventListener('scroll', listener)
   }
-
 
   let navbarlinks = select('#navbar .scrollto', true)
   const navbarlinksActive = () => {
@@ -47,7 +43,6 @@
   window.addEventListener('load', navbarlinksActive)
   onscroll(document, navbarlinksActive)
 
-
   const scrollto = (el) => {
     let header = select('#header')
     let offset = header.offsetHeight
@@ -63,7 +58,6 @@
     })
   }
 
-
   let selectHeader = select('#header')
   if (selectHeader) {
     const headerScrolled = () => {
@@ -76,7 +70,6 @@
     window.addEventListener('load', headerScrolled)
     onscroll(document, headerScrolled)
   }
-
 
   let backtotop = select('.back-to-top')
   if (backtotop) {
@@ -91,13 +84,11 @@
     onscroll(document, toggleBacktotop)
   }
 
-
   on('click', '.mobile-nav-toggle', function(e) {
     select('#navbar').classList.toggle('navbar-mobile')
     this.classList.toggle('bi-list')
     this.classList.toggle('bi-x')
   })
-
 
   on('click', '.navbar .dropdown > a', function(e) {
     if (select('#navbar').classList.contains('navbar-mobile')) {
@@ -105,7 +96,6 @@
       this.nextElementSibling.classList.toggle('dropdown-active')
     }
   }, true)
-
 
   on('click', '.scrollto', function(e) {
     if (select(this.hash)) {
@@ -122,7 +112,6 @@
     }
   }, true)
 
-
   window.addEventListener('load', () => {
     if (window.location.hash) {
       if (select(window.location.hash)) {
@@ -130,7 +119,6 @@
       }
     }
   });
-
 
   const typed = select('.typed')
   if (typed) {
@@ -145,11 +133,9 @@
     });
   }
 
-
   const portfolioLightbox = GLightbox({
     selector: '.portfolio-lightbox'
   });
-
 
   new Swiper('.testimonials-slider', {
     speed: 600,
@@ -166,7 +152,6 @@
     }
   });
 
-
   new Swiper('.portfolio-details-slider', {
     speed: 400,
     loop: true,
@@ -181,7 +166,6 @@
     }
   });
 
-
   let preloader = select('#preloader');
   if (preloader) {
     window.addEventListener('load', () => {
@@ -189,7 +173,5 @@
     });
   }
 
-
   new PureCounter();
-
 })()
