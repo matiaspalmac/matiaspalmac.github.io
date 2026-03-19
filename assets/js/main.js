@@ -1,177 +1,88 @@
-
-(function() {
+(function () {
   "use strict";
+  var langs = ["es", "en", "pt"];
+  var currentLang = localStorage.getItem("lang") || "es";
 
-  const select = (el, all = false) => {
-    el = el.trim()
-    if (all) {
-      return [...document.querySelectorAll(el)]
-    } else {
-      return document.querySelector(el)
-    }
-  }
-
-  const on = (type, el, listener, all = false) => {
-    let selectEl = select(el, all)
-    if (selectEl) {
-      if (all) {
-        selectEl.forEach(e => e.addEventListener(type, listener))
-      } else {
-        selectEl.addEventListener(type, listener)
-      }
-    }
-  }
-
-  const onscroll = (el, listener) => {
-    el.addEventListener('scroll', listener)
-  }
-
-  let navbarlinks = select('#navbar .scrollto', true)
-  const navbarlinksActive = () => {
-    let position = window.scrollY + 200
-    navbarlinks.forEach(navbarlink => {
-      if (!navbarlink.hash) return
-      let section = select(navbarlink.hash)
-      if (!section) return
-      if (position >= section.offsetTop && position <= (section.offsetTop + section.offsetHeight)) {
-        navbarlink.classList.add('active')
-      } else {
-        navbarlink.classList.remove('active')
-      }
-    })
-  }
-  window.addEventListener('load', navbarlinksActive)
-  onscroll(document, navbarlinksActive)
-
-  const scrollto = (el) => {
-    let header = select('#header')
-    let offset = header.offsetHeight
-
-    if (!header.classList.contains('header-scrolled')) {
-      offset -= 16
-    }
-
-    let elementPos = select(el).offsetTop
-    window.scrollTo({
-      top: elementPos - offset,
-      behavior: 'smooth'
-    })
-  }
-
-  let selectHeader = select('#header')
-  if (selectHeader) {
-    const headerScrolled = () => {
-      if (window.scrollY > 100) {
-        selectHeader.classList.add('header-scrolled')
-      } else {
-        selectHeader.classList.remove('header-scrolled')
-      }
-    }
-    window.addEventListener('load', headerScrolled)
-    onscroll(document, headerScrolled)
-  }
-
-  let backtotop = select('.back-to-top')
-  if (backtotop) {
-    const toggleBacktotop = () => {
-      if (window.scrollY > 100) {
-        backtotop.classList.add('active')
-      } else {
-        backtotop.classList.remove('active')
-      }
-    }
-    window.addEventListener('load', toggleBacktotop)
-    onscroll(document, toggleBacktotop)
-  }
-
-  on('click', '.mobile-nav-toggle', function(e) {
-    select('#navbar').classList.toggle('navbar-mobile')
-    this.classList.toggle('bi-list')
-    this.classList.toggle('bi-x')
-  })
-
-  on('click', '.navbar .dropdown > a', function(e) {
-    if (select('#navbar').classList.contains('navbar-mobile')) {
-      e.preventDefault()
-      this.nextElementSibling.classList.toggle('dropdown-active')
-    }
-  }, true)
-
-  on('click', '.scrollto', function(e) {
-    if (select(this.hash)) {
-      e.preventDefault()
-
-      let navbar = select('#navbar')
-      if (navbar.classList.contains('navbar-mobile')) {
-        navbar.classList.remove('navbar-mobile')
-        let navbarToggle = select('.mobile-nav-toggle')
-        navbarToggle.classList.toggle('bi-list')
-        navbarToggle.classList.toggle('bi-x')
-      }
-      scrollto(this.hash)
-    }
-  }, true)
-
-  window.addEventListener('load', () => {
-    if (window.location.hash) {
-      if (select(window.location.hash)) {
-        scrollto(window.location.hash)
-      }
-    }
-  });
-
-  const typed = select('.typed')
-  if (typed) {
-    let typed_strings = typed.getAttribute('data-typed-items')
-    typed_strings = typed_strings.split(',')
-    new Typed('.typed', {
-      strings: typed_strings,
-      loop: true,
-      typeSpeed: 100,
-      backSpeed: 50,
-      backDelay: 2000
+  function setLanguage(lang) {
+    currentLang = lang;
+    localStorage.setItem("lang", lang);
+    document.documentElement.setAttribute("data-lang", lang);
+    document.documentElement.lang = lang;
+    document.querySelectorAll("[data-es][data-en][data-pt]").forEach(function (el) {
+      el.textContent = el.getAttribute("data-" + lang);
+    });
+    document.querySelectorAll(".lang-toggle__option").forEach(function (opt) {
+      opt.classList.toggle("lang-toggle__option--active", opt.getAttribute("data-value") === lang);
     });
   }
 
-  const portfolioLightbox = GLightbox({
-    selector: '.portfolio-lightbox'
-  });
+  var nav = document.getElementById("nav");
+  var mobileToggle = document.getElementById("mobileToggle");
+  var navMenu = document.getElementById("navMenu");
+  var sections = document.querySelectorAll("section[id]");
 
-  new Swiper('.testimonials-slider', {
-    speed: 600,
-    loop: true,
-    autoplay: {
-      delay: 5000,
-      disableOnInteraction: false
-    },
-    slidesPerView: 'auto',
-    pagination: {
-      el: '.swiper-pagination',
-      type: 'bullets',
-      clickable: true
-    }
-  });
-
-  new Swiper('.portfolio-details-slider', {
-    speed: 400,
-    loop: true,
-    autoplay: {
-      delay: 5000,
-      disableOnInteraction: false
-    },
-    pagination: {
-      el: '.swiper-pagination',
-      type: 'bullets',
-      clickable: true
-    }
-  });
-
-  let preloader = select('#preloader');
-  if (preloader) {
-    window.addEventListener('load', () => {
-      preloader.remove()
+  function updateActiveLink() {
+    var scrollY = window.scrollY + 100;
+    sections.forEach(function (section) {
+      var top = section.offsetTop;
+      var height = section.offsetHeight;
+      var id = section.getAttribute("id");
+      var link = document.querySelector('.nav__link[href="#' + id + '"]');
+      if (link) {
+        link.classList.toggle("nav__link--active", scrollY >= top && scrollY < top + height);
+      }
     });
   }
 
-  new PureCounter();
-})()
+  window.addEventListener("scroll", function () {
+    nav.classList.toggle("nav--scrolled", window.scrollY > 50);
+    updateActiveLink();
+  });
+
+  mobileToggle.addEventListener("click", function () {
+    mobileToggle.classList.toggle("nav__mobile-toggle--active");
+    navMenu.classList.toggle("nav__menu--open");
+  });
+
+  navMenu.querySelectorAll(".nav__link").forEach(function (link) {
+    link.addEventListener("click", function () {
+      mobileToggle.classList.remove("nav__mobile-toggle--active");
+      navMenu.classList.remove("nav__menu--open");
+    });
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && navMenu.classList.contains("nav__menu--open")) {
+      mobileToggle.classList.remove("nav__mobile-toggle--active");
+      navMenu.classList.remove("nav__menu--open");
+      mobileToggle.focus();
+    }
+  });
+
+  document.getElementById("langToggle").addEventListener("click", function () {
+    var i = langs.indexOf(currentLang);
+    setLanguage(langs[(i + 1) % langs.length]);
+  });
+
+  var legacyToggle = document.getElementById("legacyToggle");
+  var legacyContent = document.getElementById("legacyContent");
+  legacyToggle.addEventListener("click", function () {
+    var isOpen = legacyContent.classList.toggle("legacy__content--open");
+    legacyToggle.classList.toggle("legacy__toggle--active");
+    legacyToggle.setAttribute("aria-expanded", isOpen);
+  });
+
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("fade-up--visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: "0px 0px -40px 0px" });
+
+  document.querySelectorAll(".fade-up").forEach(function (el) { observer.observe(el); });
+
+  setLanguage(currentLang);
+  updateActiveLink();
+})();

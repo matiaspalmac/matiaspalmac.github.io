@@ -1,113 +1,164 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-lang="es">
 
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
-  <title>ParkMatias</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <link href="assets/css/style.css" rel="stylesheet">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matias Palma — Full-Stack Developer</title>
+  <meta name="description"
+    content="Full-Stack Developer from Chile. Building real solutions for real problems. Creator of Daisu, Rankeao, and more.">
+  <meta name="keywords" content="full-stack developer, web developer, Chile, Temuco, Next.js, React, software engineer">
+  <meta name="author" content="Matias Palma Canio">
+  <meta property="og:title" content="Matias Palma — Full-Stack Developer">
+  <meta property="og:description" content="Building real solutions for real problems. Full-Stack Developer from Chile.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://matiaspalmac.github.io">
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/83047050?v=4">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Matias Palma — Full-Stack Developer">
+  <meta name="twitter:description"
+    content="Building real solutions for real problems. Full-Stack Developer from Chile.">
+  <meta name="twitter:image" content="https://avatars.githubusercontent.com/u/83047050?v=4">
+  <meta name="theme-color" content="#0a0a0b">
+  <link rel="canonical" href="https://matiaspalmac.github.io">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='monospace' font-size='28' font-weight='bold' fill='%233b82f6'%3E%26lt;/%26gt;%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
-<body>    
-
-  <header id="header" class="fixed-top">
-    <div class="container d-flex align-items-center justify-content-between">
-
-<a href="index.html" class="logo"><img src="" alt="" class="img-fluid"></a>
-
-      <nav id="navbar" class="navbar">
-        <ul>
-          <li><a class="nav-link scrollto active" href="#hero">Inicio</a></li>
-          <li><a class="nav-link scrollto" href="#about">Sobre mi</a></li>
-          <li><a class="nav-link scrollto" href="#services">Servicios</a></li>
-          <li><a class="nav-link scrollto " href="#work">Proyectos</a></li>
-        </ul>
-        <i class="bi bi-list mobile-nav-toggle"></i>
-      </nav>
+<body>
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <div class="nav__container">
+      <a href="#" class="nav__logo">MP<span class="accent">.</span></a>
+      <div class="nav__menu" id="navMenu">
+        <a href="#about" class="nav__link" data-es="Sobre mí" data-en="About" data-pt="Sobre mim">Sobre mí</a>
+        <a href="#experience" class="nav__link" data-es="Experiencia" data-en="Experience"
+          data-pt="Experiência">Experiencia</a>
+        <a href="#projects" class="nav__link" data-es="Proyectos" data-en="Projects" data-pt="Projetos">Proyectos</a>
+        <a href="#contact" class="nav__link" data-es="Contacto" data-en="Contact" data-pt="Contato">Contacto</a>
+      </div>
+      <div class="nav__actions">
+        <button class="lang-toggle" id="langToggle" aria-label="Toggle language">
+          <span class="lang-toggle__option" data-value="es">ES</span>
+          <span class="lang-toggle__separator">/</span>
+          <span class="lang-toggle__option" data-value="en">EN</span>
+          <span class="lang-toggle__separator">/</span>
+          <span class="lang-toggle__option" data-value="pt">PT</span>
+        </button>
+        <button class="nav__mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
-  </header>
+  </nav>
 
-  <div id="hero" class="hero route bg-image" style="background-image: url(assets/img/fondo.jpg)">
-    <div class="overlay-itro"></div>
-    <div class="hero-content display-table">
-      <div class="table-cell">
-        <div class="container">
-          <h1 class="hero-title mb-4">ParkMatias</h1>
-          <p class="hero-subtitle"><span class="typed" data-typed-items="Programador, Diseñador, Freelancer"></span></p>
-          <p class="pt-3"><a class="btn btn-primary btn js-scroll px-4" href="#about" role="button">Leer mas</a></p>
+  <section class="hero" id="hero">
+    <div class="hero__container">
+      <div class="hero__content">
+        <div class="hero__badge fade-up">
+          <span class="hero__badge-dot"></span>
+          <span data-es="Disponible para trabajar" data-en="Open to work" data-pt="Disponível para trabalhar">Disponible
+            para trabajar</span>
+        </div>
+        <p class="hero__greeting fade-up" data-es="Hola, soy" data-en="Hi, I'm" data-pt="Olá, eu sou">Hola, soy</p>
+        <h1 class="hero__name fade-up">Matias Palma<span class="accent">.</span></h1>
+        <h2 class="hero__title fade-up" data-es="Desarrollador Full-Stack" data-en="Full-Stack Developer"
+          data-pt="Desenvolvedor Full-Stack">Desarrollador Full-Stack</h2>
+        <p class="hero__description fade-up"
+          data-es="Construyo soluciones que resuelven problemas reales de negocio y operación. Desde la arquitectura hasta el despliegue productivo. Remoto o presencial en Temuco."
+          data-en="I build solutions that solve real business and operational problems. From architecture to production deployment. Remote or on-site in Temuco."
+          data-pt="Construo soluções que resolvem problemas reais de negócio e operação. Da arquitetura ao deploy em produção. Remoto ou presencial em Temuco.">
+          Construyo soluciones que resuelven problemas reales de negocio y operación. Desde la arquitectura hasta el
+          despliegue productivo. Remoto o presencial en Temuco.</p>
+        <div class="hero__actions fade-up">
+          <a href="https://www.linkedin.com/in/matiaspalmac/" target="_blank" rel="noopener noreferrer"
+            class="btn btn--primary" data-es="Contáctame en LinkedIn" data-en="Reach me on LinkedIn"
+            data-pt="Me contate no LinkedIn">Contáctame en LinkedIn</a>
+          <a href="#projects" class="btn btn--outline" data-es="Ver proyectos" data-en="View projects"
+            data-pt="Ver projetos">Ver proyectos</a>
+        </div>
+      </div>
+      <div class="hero__visual fade-up">
+        <div class="hero__card">
+          <div class="hero__card-header">
+            <span class="dot dot--red"></span><span class="dot dot--yellow"></span><span class="dot dot--green"></span>
+          </div>
+          <pre class="hero__code"><code><span class="code-keyword">const</span> <span class="code-var">developer</span> = {
+  <span class="code-key">name</span>: <span class="code-string">"Matias Palma"</span>,
+  <span class="code-key">role</span>: <span class="code-string">"Full-Stack Dev"</span>,
+  <span class="code-key">location</span>: <span class="code-string">"Temuco, Chile"</span>,
+  <span class="code-key">stack</span>: [<span class="code-string">"Next.js"</span>, <span class="code-string">"React"</span>, <span class="code-string">"Node"</span>, <span class="code-string">"SQL"</span>],
+  <span class="code-key">available</span>: <span class="code-bool">true</span>
+};</code></pre>
         </div>
       </div>
     </div>
-  </div>
+    <div class="hero__scroll">
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
 
-  <main id="main">
-    <section id="about" class="about-mf sect-pt4 route">
+  <main>
+    <section class="section" id="about">
       <div class="container">
-        <div class="row">
-          <div class="col-sm-12">
-            <div class="box-shadow-full">
-              <div class="row">
-                <div class="col-md-6">
-                  <div class="row">
-                    <div class="col-sm-6 col-md-5">
-                      <div class="about-img">
-                        <img src="https://avatars.githubusercontent.com/u/83047050?v=4" class="img-fluid rounded b-shadow-a" alt="">
-                      </div>
-                    </div>
-                    <div class="col-sm-6 col-md-7">
-                      <div class="about-info">
-                        <p><span class="title-s">Nombre: </span> <span>Matias</span></p>
-                        <p><span class="title-s">Email: </span> <span>matiaspalma2594@gmail.com</span></p>
-                        <p><span class="title-s">Telefono: </span> <span>...</span></p>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="skill-mf">
-                    <p class="title-s">Habilidades</p>
-                    <span>Lua</span> <span class="pull-right">65%</span>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" style="width: 65%;" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                    <span>Python</span> <span class="pull-right">45%</span>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" style="width: 45%" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                    <span>HTML</span> <span class="pull-right">60%</span>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" style="width: 60%" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                    <span>CSS</span> <span class="pull-right">55%</span>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" style="width: 55%" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                    <span>JS </span><span class="pull-right">40%</span>
-                    <div class="progress">
-                      <div class="progress-bar" role="progressbar" style="width: 40%" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-md-6">
-                  <div class="about-me pt-4 pt-md-0">
-                    <div class="title-box-2">
-                      <h5 class="title-left">
-                        Sobre Mi
-                      </h5>
-                    </div>
-                    <p class="lead">
-                      ¡Hola! Soy Matias, un apasionado desarrollador de servidores para videojuegos.
-                      Mi objetivo es crear infraestructuras y arquitecturas que impulsen la diversión y la emoción en el mundo de los juegos en línea.
-                      A través de mi experiencia y dedicación, he trabajado en proyectos de servidor personalizados para juegos populares como Minecraft, Rust, FiveM y más.
-                  </div>
-                </div>
+        <h2 class="section__title fade-up" data-es="Sobre mí" data-en="About me" data-pt="Sobre mim">Sobre mí</h2>
+        <div class="about">
+          <div class="about__image fade-up">
+            <img src="https://avatars.githubusercontent.com/u/83047050?v=4" alt="Matias Palma" width="280" height="280">
+          </div>
+          <div class="about__content fade-up">
+            <p class="about__text"
+              data-es="Soy desarrollador full-stack con experiencia en aplicaciones web y gestión de bases de datos relacionales. He manejado infraestructura de servidores para comunidades de alto tráfico, donde la estabilidad, baja latencia y escalabilidad son no negociables."
+              data-en="I'm a full-stack developer with experience in web applications and relational database management. I've managed server infrastructure for high-traffic communities, where stability, low latency, and scalability are non-negotiable."
+              data-pt="Sou desenvolvedor full-stack com experiência em aplicações web e gestão de bancos de dados relacionais. Gerenciei infraestrutura de servidores para comunidades de alto tráfego, onde estabilidade, baixa latência e escalabilidade são inegociáveis.">
+              Soy desarrollador full-stack con experiencia en aplicaciones web y gestión de bases de datos relacionales.
+              He manejado infraestructura de servidores para comunidades de alto tráfico, donde la estabilidad, baja
+              latencia y escalabilidad son no negociables.</p>
+            <p class="about__text"
+              data-es="Me gusta entender la tecnología de punta a punta: desde la arquitectura física hasta el despliegue productivo. Trabajo con autonomía en entornos de alta presión y disfruto optimizar procesos hasta que fluyan solos."
+              data-en="I like to understand technology end to end: from physical architecture to production deployment. I work autonomously in high-pressure environments and enjoy optimizing processes until they run on their own."
+              data-pt="Gosto de entender a tecnologia de ponta a ponta: da arquitetura física ao deploy em produção. Trabalho com autonomia em ambientes de alta pressão e gosto de otimizar processos até que funcionem sozinhos.">
+              Me gusta entender la tecnología de punta a punta: desde la arquitectura física hasta el despliegue
+              productivo. Trabajo con autonomía en entornos de alta presión y disfruto optimizar procesos hasta que
+              fluyan solos.</p>
+            <div class="about__details">
+              <div class="about__detail">
+                <span class="about__detail-label" data-es="Ubicación" data-en="Location"
+                  data-pt="Localização">Ubicación</span>
+                <span class="about__detail-value">Temuco, Chile</span>
+              </div>
+              <div class="about__detail">
+                <span class="about__detail-label" data-es="Educación" data-en="Education"
+                  data-pt="Educação">Educación</span>
+                <span class="about__detail-value" data-es="Ing. Informática — AIEP" data-en="CS Engineering — AIEP"
+                  data-pt="Eng. Informática — AIEP">Ing. Informática — AIEP</span>
+              </div>
+              <div class="about__detail">
+                <span class="about__detail-label" data-es="Idiomas" data-en="Languages" data-pt="Idiomas">Idiomas</span>
+                <span class="about__detail-value" data-es="Español · Inglés · Portugués"
+                  data-en="Spanish · English · Portuguese" data-pt="Espanhol · Inglês · Português">Español · Inglés ·
+                  Portugués</span>
+              </div>
+              <div class="about__detail">
+                <span class="about__detail-label" data-es="Certificación" data-en="Certification"
+                  data-pt="Certificação">Certificación</span>
+                <span class="about__detail-value">Responsive Web Design</span>
+              </div>
+            </div>
+            <div class="about__tech">
+              <h3 class="about__tech-title" data-es="Tecnologías" data-en="Technologies" data-pt="Tecnologias">
+                Tecnologías</h3>
+              <div class="tech-tags">
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Tailwind CSS</span>
+                <span class="tech-tag">SQL</span>
               </div>
             </div>
           </div>
@@ -115,305 +166,366 @@
       </div>
     </section>
 
-    <section id="services" class="services-mf pt-5 route">
+    <section class="section section--alt" id="experience">
       <div class="container">
-        <div class="row">
-          <div class="col-sm-12">
-            <div class="title-box text-center">
-              <h3 class="title-a">
-                Servicios
-              </h3>
-              <p class="subtitle-a">
-                Ofrezco una variedad de servicios para garantizar que tus proyectos sean exitosos y emocionantes. Algunos de mis servicios incluyen:
-              </p>
-              <div class="line-mf"></div>
+        <h2 class="section__title fade-up" data-es="Experiencia" data-en="Experience" data-pt="Experiência">Experiencia
+        </h2>
+        <div class="timeline">
+          <div class="timeline__item fade-up">
+            <div class="timeline__marker"></div>
+            <div class="timeline__content">
+              <div class="timeline__header">
+                <div>
+                  <h3 class="timeline__title" data-es="Desarrollador de Sistemas & Soporte IT"
+                    data-en="Systems Developer & IT Support" data-pt="Desenvolvedor de Sistemas & Suporte TI">
+                    Desarrollador de Sistemas & Soporte IT</h3>
+                  <p class="timeline__company">AV GRAFFIX</p>
+                </div>
+                <span class="timeline__date" data-es="Feb 2026 — Presente" data-en="Feb 2026 — Present"
+                  data-pt="Fev 2026 — Presente">Feb 2026 — Presente</span>
+              </div>
+              <ul class="timeline__list">
+                <li
+                  data-es="Desarrollo de un sistema de gestión interna (ERP) para optimizar la rentabilidad real del negocio"
+                  data-en="Development of an internal management system (ERP) to optimize real business profitability"
+                  data-pt="Desenvolvimento de um sistema de gestão interna (ERP) para otimizar a rentabilidade real do negócio">
+                  Desarrollo de un sistema de gestión interna (ERP) para optimizar la rentabilidad real del negocio</li>
+                <li data-es="Mantenimiento técnico y mejora continua del sitio web oficial"
+                  data-en="Technical maintenance and continuous improvement of the official website"
+                  data-pt="Manutenção técnica e melhoria contínua do site oficial">Mantenimiento técnico y mejora
+                  continua del sitio web oficial</li>
+                <li data-es="Administración y soporte de infraestructura tecnológica"
+                  data-en="IT infrastructure administration and support"
+                  data-pt="Administração e suporte de infraestrutura tecnológica">Administración y soporte de
+                  infraestructura tecnológica</li>
+              </ul>
+              <div class="timeline__tags">
+                <span class="tech-tag tech-tag--sm">Next.js</span>
+                <span class="tech-tag tech-tag--sm">Drizzle ORM</span>
+                <span class="tech-tag tech-tag--sm">Turso</span>
+                <span class="tech-tag tech-tag--sm">NextAuth</span>
+                <span class="tech-tag tech-tag--sm">PWA</span>
+              </div>
             </div>
           </div>
-        </div>
-        <div class="row">
-          <div class="col-md-4">
-            <div class="service-box">
-              <div class="service-ico">
-                <span class="ico-circle"><i class="bi bi-controller"></i></span>
+          <div class="timeline__item fade-up">
+            <div class="timeline__marker"></div>
+            <div class="timeline__content">
+              <div class="timeline__header">
+                <div>
+                  <h3 class="timeline__title" data-es="Fundador & Desarrollador Principal"
+                    data-en="Founder & Lead Developer" data-pt="Fundador & Desenvolvedor Principal">Fundador &
+                    Desarrollador Principal</h3>
+                  <p class="timeline__company">Daisu</p>
+                </div>
+                <span class="timeline__date" data-es="Sep 2024 — Presente" data-en="Sep 2024 — Present"
+                  data-pt="Set 2024 — Presente">Sep 2024 — Presente</span>
               </div>
-              <div class="service-content">
-                <h2 class="s-title">Creación de Servidores Personalizados</h2>
-                <p class="s-description text-center">
-                  Desarrollo de servidores a medida para juegos como Minecraft, Rust, FiveM y otros.
-                  Adaptados a tus necesidades y requerimientos específicos.
-                </p>
+              <ul class="timeline__list">
+                <li data-es="Desarrollo integral de una plataforma de intercambio de idiomas con alcance global"
+                  data-en="Full development of a language exchange platform with global reach"
+                  data-pt="Desenvolvimento integral de uma plataforma de intercâmbio de idiomas com alcance global">
+                  Desarrollo integral de una plataforma de intercambio de idiomas con alcance global</li>
+                <li data-es="Diseño, desarrollo y despliegue completo del stack tecnológico (Full-stack)"
+                  data-en="Design, development, and complete deployment of the tech stack (Full-stack)"
+                  data-pt="Design, desenvolvimento e deploy completo do stack tecnológico (Full-stack)">Diseño,
+                  desarrollo y despliegue completo del stack tecnológico (Full-stack)</li>
+                <li data-es="Gestión de producto, UX y hoja de ruta técnica"
+                  data-en="Product management, UX, and technical roadmap"
+                  data-pt="Gestão de produto, UX e roadmap técnico">Gestión de producto, UX y hoja de ruta técnica</li>
+              </ul>
+              <div class="timeline__tags">
+                <span class="tech-tag tech-tag--sm">Next.js</span>
+                <span class="tech-tag tech-tag--sm">Express</span>
+                <span class="tech-tag tech-tag--sm">Socket.io</span>
+                <span class="tech-tag tech-tag--sm">Turso</span>
+                <span class="tech-tag tech-tag--sm">i18n</span>
               </div>
             </div>
           </div>
-          <div class="col-md-4">
-            <div class="service-box">
-              <div class="service-ico">
-                <span class="ico-circle"><i class="bi bi-card-checklist"></i></span>
+          <div class="timeline__item fade-up">
+            <div class="timeline__marker"></div>
+            <div class="timeline__content">
+              <div class="timeline__header">
+                <div>
+                  <h3 class="timeline__title" data-es="Desarrollador Freelance" data-en="Freelance Developer"
+                    data-pt="Desenvolvedor Freelance">Desarrollador Freelance</h3>
+                  <p class="timeline__company" data-es="Servidores de juegos" data-en="Game servers"
+                    data-pt="Servidores de jogos">Servidores de juegos</p>
+                </div>
+                <span class="timeline__date">2022 — 2024</span>
               </div>
-              <div class="service-content">
-                <h2 class="s-title">Implementación de Sistemas de Seguridad</h2>
-                <p class="s-description text-center">
-                  Garantizar la integridad y seguridad de tus servidores mediante la implementación de sistemas de protección avanzados y anticheats.
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="service-box">
-              <div class="service-ico">
-                <span class="ico-circle"><i class="bi bi-binoculars"></i></span>
-              </div>
-              <div class="service-content">
-                <h2 class="s-title">Optimización de Rendimiento</h2>
-                <p class="s-description text-center">
-                  Mejora del rendimiento y la estabilidad de tus servidores para ofrecer una experiencia de juego fluida incluso con un alto volumen de jugadores.
-                </p>
+              <ul class="timeline__list">
+                <li data-es="Desarrollo de servidores personalizados para comunidades de FiveM"
+                  data-en="Development of custom servers for FiveM communities"
+                  data-pt="Desenvolvimento de servidores personalizados para comunidades FiveM">Desarrollo de servidores
+                  personalizados para comunidades de FiveM</li>
+                <li data-es="Gestión de infraestructura para comunidades de alto tráfico (+39 clientes)"
+                  data-en="Infrastructure management for high-traffic communities (39+ clients)"
+                  data-pt="Gestão de infraestrutura para comunidades de alto tráfego (+39 clientes)">Gestión de
+                  infraestructura para comunidades de alto tráfico (+39 clientes)</li>
+                <li data-es="Optimización de rendimiento y sistemas de seguridad"
+                  data-en="Performance optimization and security systems"
+                  data-pt="Otimização de desempenho e sistemas de segurança">Optimización de rendimiento y sistemas de
+                  seguridad</li>
+              </ul>
+              <div class="timeline__tags">
+                <span class="tech-tag tech-tag--sm">Lua</span>
+                <span class="tech-tag tech-tag--sm">Svelte</span>
+                <span class="tech-tag tech-tag--sm">JavaScript</span>
+                <span class="tech-tag tech-tag--sm">SQL</span>
               </div>
             </div>
           </div>
         </div>
       </div>
     </section>
-    <div class="section-counter paralax-mf bg-image" style="background-image: url(assets/img/fondo.jpg)">
-      <div class="overlay-mf"></div>
-      <div class="container position-relative">
-        <div class="row">
-          <div class="col-sm-3 col-lg-3">
-            <div class="counter-box counter-box pt-4 pt-md-0">
-              <div class="counter-ico">
-                <span class="ico-circle"><i class="bi bi-check"></i></span>
-              </div>
-              <div class="counter-num">
-                <p data-purecounter-start="0" data-purecounter-end="7" data-purecounter-duration="1" class="counter purecounter"></p>
-                <span class="counter-text">TRABAJOS COMPLETADOS</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-3 col-lg-3">
-            <div class="counter-box pt-4 pt-md-0">
-              <div class="counter-ico">
-                <span class="ico-circle"><i class="bi bi-journal-richtext"></i></span>
-              </div>
-              <div class="counter-num">
-                <p data-purecounter-start="0" data-purecounter-end="3" data-purecounter-duration="1" class="counter purecounter"></p>
-                <span class="counter-text">AÑOS DE EXPERIENCIA</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-3 col-lg-3">
-            <div class="counter-box pt-4 pt-md-0">
-              <div class="counter-ico">
-                <span class="ico-circle"><i class="bi bi-people"></i></span>
-              </div>
-              <div class="counter-num">
-                <p data-purecounter-start="0" data-purecounter-end="39" data-purecounter-duration="1" class="counter purecounter"></p>
-                <span class="counter-text">CLIENTES TOTALES</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-3 col-lg-3">
-            <div class="counter-box pt-4 pt-md-0">
-              <div class="counter-ico">
-                <span class="ico-circle"><i class="bi bi-award"></i></span>
-              </div>
-              <div class="counter-num">
-                <p data-purecounter-start="0" data-purecounter-end="2" data-purecounter-duration="1" class="counter purecounter"></p>
-                <span class="counter-text">CERTIFICACIONES</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <section id="work" class="portfolio-mf sect-pt4 route">
+
+    <section class="section" id="projects">
       <div class="container">
-        <div class="row">
-          <div class="col-sm-12">
-            <div class="title-box text-center">
-              <h3 class="title-a">
-                Portafolio
-              </h3>
-              <p class="subtitle-a">
-                He tenido el privilegio de trabajar en emocionantes proyectos. Aquí hay una muestra de algunos de mis trabajos más destacados:
-              <div class="line-mf"></div>
+        <h2 class="section__title fade-up" data-es="Proyectos" data-en="Projects" data-pt="Projetos">Proyectos</h2>
+        <div class="projects-grid">
+          <article class="project-card project-card--featured fade-up">
+            <div class="project-card__badge" data-es="Fundador" data-en="Founder" data-pt="Fundador">Fundador</div>
+            <div class="project-card__content">
+              <h3 class="project-card__title">Daisu</h3>
+              <p class="project-card__description"
+                data-es="Plataforma de intercambio de idiomas con arquitectura full-stack separada. Frontend en Next.js + backend API en Express con Socket.io para chat en tiempo real. Sistema de matching tandem, 25+ tablas en base de datos, perfiles personalizables, moderación, dashboard admin e i18n en 3 idiomas."
+                data-en="Language exchange platform with separate full-stack architecture. Next.js frontend + Express backend API with Socket.io for real-time chat. Tandem matching system, 25+ database tables, customizable profiles, moderation, admin dashboard, and i18n in 3 languages."
+                data-pt="Plataforma de intercâmbio de idiomas com arquitetura full-stack separada. Frontend em Next.js + API backend em Express com Socket.io para chat em tempo real. Sistema de matching tandem, 25+ tabelas no banco de dados, perfis personalizáveis, moderação, dashboard admin e i18n em 3 idiomas.">
+                Plataforma de intercambio de idiomas con arquitectura full-stack separada. Frontend en Next.js + backend
+                API en Express con Socket.io para chat en tiempo real. Sistema de matching tandem, 25+ tablas en base de
+                datos, perfiles personalizables, moderación, dashboard admin e i18n en 3 idiomas.</p>
+              <div class="project-card__tech">
+                <span class="tech-tag tech-tag--sm">Next.js</span>
+                <span class="tech-tag tech-tag--sm">Express</span>
+                <span class="tech-tag tech-tag--sm">Socket.io</span>
+                <span class="tech-tag tech-tag--sm">Turso</span>
+                <span class="tech-tag tech-tag--sm">NextAuth</span>
+                <span class="tech-tag tech-tag--sm">Tailwind</span>
+              </div>
+              <div class="project-card__links">
+                <a href="https://daisu.vercel.app" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  <span data-es="Ver sitio" data-en="Visit site" data-pt="Ver site">Ver sitio</span>
+                </a>
+              </div>
             </div>
-          </div>
+          </article>
+          <article class="project-card project-card--featured fade-up">
+            <div class="project-card__badge" data-es="Co-Fundador" data-en="Co-Founder" data-pt="Co-Fundador">
+              Co-Fundador</div>
+            <div class="project-card__content">
+              <h3 class="project-card__title">Rankeao</h3>
+              <p class="project-card__description"
+                data-es="Plataforma de torneos TCG con arquitectura de microservicios. Backend en Go (11 servicios), PostgreSQL con PostGIS, frontend web (Next.js), backoffice, portal de tenants y app móvil (React Native/Expo). Incluye torneos, marketplace C2C, gamificación, sistema de decks, chat y multi-tenancy."
+                data-en="TCG tournament platform with microservices architecture. Go backend (11 services), PostgreSQL with PostGIS, web frontend (Next.js), backoffice, tenants portal, and mobile app (React Native/Expo). Includes tournaments, C2C marketplace, gamification, deck system, chat, and multi-tenancy."
+                data-pt="Plataforma de torneios TCG com arquitetura de microsserviços. Backend em Go (11 serviços), PostgreSQL com PostGIS, frontend web (Next.js), backoffice, portal de tenants e app mobile (React Native/Expo). Inclui torneios, marketplace C2C, gamificação, sistema de decks, chat e multi-tenancy.">
+                Plataforma de torneos TCG con arquitectura de microservicios. Backend en Go (11 servicios), PostgreSQL
+                con PostGIS, frontend web (Next.js), backoffice, portal de tenants y app móvil (React Native/Expo).
+                Incluye torneos, marketplace C2C, gamificación, sistema de decks, chat y multi-tenancy.</p>
+              <div class="project-card__tech">
+                <span class="tech-tag tech-tag--sm">Go</span>
+                <span class="tech-tag tech-tag--sm">PostgreSQL</span>
+                <span class="tech-tag tech-tag--sm">Next.js</span>
+                <span class="tech-tag tech-tag--sm">React Native</span>
+                <span class="tech-tag tech-tag--sm">Expo</span>
+                <span class="tech-tag tech-tag--sm">Zustand</span>
+              </div>
+              <div class="project-card__links">
+                <a href="https://rankeao.cl" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  <span data-es="Ver sitio" data-en="Visit site" data-pt="Ver site">Ver sitio</span>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card fade-up">
+            <div class="project-card__badge" data-es="Trabajo" data-en="Work" data-pt="Trabalho">Trabajo</div>
+            <div class="project-card__content">
+              <h3 class="project-card__title">AV GRAFFIX</h3>
+              <p class="project-card__description"
+                data-es="Sitio web corporativo + sistema ERP interno (PWA) de 21 módulos y 28 tablas. El ERP incluye cotizaciones, facturación, inventario, producción, cronograma Gantt, RBAC, exportación PDF/Excel, rate limiting y auditoría completa. Todo con Drizzle ORM y Server Actions."
+                data-en="Corporate website + internal ERP system (PWA) with 21 modules and 28 tables. The ERP includes quotes, invoicing, inventory, production, Gantt scheduling, RBAC, PDF/Excel export, rate limiting, and full audit logging. Built with Drizzle ORM and Server Actions."
+                data-pt="Site corporativo + sistema ERP interno (PWA) com 21 módulos e 28 tabelas. O ERP inclui cotações, faturamento, estoque, produção, cronograma Gantt, RBAC, exportação PDF/Excel, rate limiting e auditoria completa. Tudo com Drizzle ORM e Server Actions.">
+                Sitio web corporativo + sistema ERP interno (PWA) de 21 módulos y 28 tablas. El ERP incluye
+                cotizaciones, facturación, inventario, producción, cronograma Gantt, RBAC, exportación PDF/Excel, rate
+                limiting y auditoría completa. Todo con Drizzle ORM y Server Actions.</p>
+              <div class="project-card__tech">
+                <span class="tech-tag tech-tag--sm">Next.js</span>
+                <span class="tech-tag tech-tag--sm">Drizzle ORM</span>
+                <span class="tech-tag tech-tag--sm">Turso</span>
+                <span class="tech-tag tech-tag--sm">NextAuth</span>
+                <span class="tech-tag tech-tag--sm">Tailwind</span>
+                <span class="tech-tag tech-tag--sm">PWA</span>
+              </div>
+              <div class="project-card__links">
+                <a href="https://avgraffix.cl" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  <span data-es="Ver sitio" data-en="Visit site" data-pt="Ver site">Ver sitio</span>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card fade-up">
+            <div class="project-card__badge">Freelance</div>
+            <div class="project-card__content">
+              <h3 class="project-card__title">Banda MalPaso</h3>
+              <p class="project-card__description"
+                data-es="Sitio web para grupo musical chileno con CMS headless basado en JSON, carrusel hero con Framer Motion, embed de Spotify, videos de YouTube, calendario de shows y SEO avanzado con Schema.org. Contenido actualizable sin tocar código."
+                data-en="Website for a Chilean music group with headless JSON-based CMS, hero carousel with Framer Motion, Spotify embed, YouTube videos, show calendar, and advanced SEO with Schema.org. Content updatable without touching code."
+                data-pt="Site para grupo musical chileno com CMS headless baseado em JSON, carrossel hero com Framer Motion, embed do Spotify, vídeos do YouTube, calendário de shows e SEO avançado com Schema.org. Conteúdo atualizável sem tocar no código.">
+                Sitio web para grupo musical chileno con CMS headless basado en JSON, carrusel hero con Framer Motion,
+                embed de Spotify, videos de YouTube, calendario de shows y SEO avanzado con Schema.org. Contenido
+                actualizable sin tocar código.</p>
+              <div class="project-card__tech">
+                <span class="tech-tag tech-tag--sm">Next.js</span>
+                <span class="tech-tag tech-tag--sm">TypeScript</span>
+                <span class="tech-tag tech-tag--sm">Framer Motion</span>
+                <span class="tech-tag tech-tag--sm">SEO</span>
+              </div>
+              <div class="project-card__links">
+                <a href="https://bandamalpaso.vercel.app" target="_blank" rel="noopener noreferrer"
+                  class="project-card__link">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  <span data-es="Ver sitio" data-en="Visit site" data-pt="Ver site">Ver sitio</span>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card fade-up">
+            <div class="project-card__badge" data-es="Comunidad" data-en="Community" data-pt="Comunidade">Comunidad
+            </div>
+            <div class="project-card__content">
+              <h3 class="project-card__title">Heartopia Chile Wiki + Annie Bot</h3>
+              <p class="project-card__description"
+                data-es="Ecosistema de dos apps conectadas por la misma base de datos Turso. La wiki (Next.js) tiene +400 items, panel admin CRUD, perfiles de Discord, búsqueda con sinónimos y sistema de eventos con donaciones. Annie (Discord.js) tiene 64 comandos, 29 tablas, economía completa, casino, crafteo, mascotas y sistema de habilidades."
+                data-en="Two-app ecosystem connected by the same Turso database. The wiki (Next.js) has 400+ items, admin CRUD panel, Discord profiles, synonym search, and event system with donations. Annie (Discord.js) has 64 commands, 29 tables, full economy, casino, crafting, pets, and skill system."
+                data-pt="Ecossistema de duas apps conectadas pelo mesmo banco de dados Turso. A wiki (Next.js) tem +400 itens, painel admin CRUD, perfis do Discord, busca com sinônimos e sistema de eventos com doações. Annie (Discord.js) tem 64 comandos, 29 tabelas, economia completa, cassino, crafting, pets e sistema de habilidades.">
+                Ecosistema de dos apps conectadas por la misma base de datos Turso. La wiki (Next.js) tiene +400 items,
+                panel admin CRUD, perfiles de Discord, búsqueda con sinónimos y sistema de eventos con donaciones. Annie
+                (Discord.js) tiene 64 comandos, 29 tablas, economía completa, casino, crafteo, mascotas y sistema de
+                habilidades.</p>
+              <div class="project-card__tech">
+                <span class="tech-tag tech-tag--sm">Next.js</span>
+                <span class="tech-tag tech-tag--sm">Discord.js</span>
+                <span class="tech-tag tech-tag--sm">Turso</span>
+                <span class="tech-tag tech-tag--sm">NextAuth</span>
+                <span class="tech-tag tech-tag--sm">Radix UI</span>
+                <span class="tech-tag tech-tag--sm">Recharts</span>
+              </div>
+              <div class="project-card__links">
+                <a href="https://heartopiachile.vercel.app" target="_blank" rel="noopener noreferrer"
+                  class="project-card__link">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  <span>Wiki</span>
+                </a>
+                <a href="https://github.com/matiaspalmac/annie" target="_blank" rel="noopener noreferrer"
+                  class="project-card__link">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                  </svg>
+                  <span>Annie Bot</span>
+                </a>
+              </div>
+            </div>
+          </article>
         </div>
-        <div class="row">
-          <div class="col-md-4">
-            <div class="work-box">
-              <a href="assets/img/work-1.png" data-gallery="portfolioGallery" class="portfolio-lightbox">
-                <div class="work-img">
-                  <img src="assets/img/work-1.png" alt="" class="img-fluid">
-                </div>
-              </a>
-              <div class="work-content">
-                <div class="row">
-                  <div class="col-sm-8">
-                    <h2 class="w-title">Oblivion RP</h2>
-                    <div class="w-more">
-                      <span class="w-ctegory">Servidor Personalizado</span> / <span class="w-date">agosto 2022</span>
-                    </div>
-                  </div>
-                  <div class="col-sm-4">
-                    <div class="w-like">
-                    </div>
-                  </div>
-                </div>
+        <div class="legacy fade-up">
+          <button class="legacy__toggle" id="legacyToggle" aria-expanded="false" aria-controls="legacyContent">
+            <span data-es="Proyectos anteriores (2022-2023)" data-en="Earlier projects (2022-2023)"
+              data-pt="Projetos anteriores (2022-2023)">Proyectos anteriores (2022-2023)</span>
+            <svg class="legacy__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </button>
+          <div class="legacy__content" id="legacyContent">
+            <div class="legacy__grid">
+              <div class="legacy__item">
+                <h4>Wonder RP</h4>
+                <p data-es="Servidor personalizado FiveM" data-en="Custom FiveM server"
+                  data-pt="Servidor personalizado FiveM">Servidor personalizado FiveM</p>
+                <span class="legacy__date">Ene 2023</span>
+              </div>
+              <div class="legacy__item">
+                <h4>La Factoria RP</h4>
+                <p data-es="Servidor personalizado FiveM" data-en="Custom FiveM server"
+                  data-pt="Servidor personalizado FiveM">Servidor personalizado FiveM</p>
+                <span class="legacy__date">Jun 2023</span>
+              </div>
+              <div class="legacy__item">
+                <h4>Humildes RP</h4>
+                <p data-es="Servidor personalizado FiveM" data-en="Custom FiveM server"
+                  data-pt="Servidor personalizado FiveM">Servidor personalizado FiveM</p>
+                <span class="legacy__date">Sep 2023</span>
               </div>
             </div>
           </div>
-          <div class="col-md-4">
-            <div class="work-box">
-              <a href="assets/img/work-2.png" data-gallery="portfolioGallery" class="portfolio-lightbox">
-                <div class="work-img">
-                  <img src="assets/img/work-2.png" alt="" class="img-fluid">
-                </div>
-              </a>
-              <div class="work-content">
-                <div class="row">
-                  <div class="col-sm-8">
-                    <h2 class="w-title">Wonder RP</h2>
-                    <div class="w-more">
-                      <span class="w-ctegory">Servidor Personalizado</span> / <span class="w-date">Enero 2023</span>
-                    </div>
-                  </div>
-                  <div class="col-sm-4">
-                    <div class="w-like">
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="work-box">
-              <a href="assets/img/work-3.png" data-gallery="portfolioGallery" class="portfolio-lightbox">
-                <div class="work-img">
-                  <img src="assets/img/work-3.png" alt="" class="img-fluid">
-                </div>
-              </a>
-              <div class="work-content">
-                <div class="row">
-                  <div class="col-sm-8">
-                    <h2 class="w-title">La Factoria RP</h2>
-                    <div class="w-more">
-                      <span class="w-ctegory">Servidor Personalizado</span> / <span class="w-date">junio 2023</span>
-                    </div>
-                  </div>
-                  <div class="col-sm-4">
-                    <div class="w-like">
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
         </div>
       </div>
-      <div class="col-md-4">
-        <div class="work-box">
-          <a href="assets/img/work-4.png" data-gallery="portfolioGallery" class="portfolio-lightbox">
-            <div class="work-img">
-              <img src="assets/img/work-4.png" alt="" class="img-fluid">
-            </div>
-          </a>
-          <div class="work-content">
-            <div class="row">
-              <div class="col-sm-8">
-                <h2 class="w-title">Humildes RP</h2>
-                <div class="w-more">
-                  <span class="w-ctegory">Servidor Personalizado</span> / <span class="w-date">septiembre 2023</span>
-                </div>
-              </div>
-              <div class="col-sm-4">
-                <div class="w-like">
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-    <div class="testimonials paralax-mf bg-image" style="background-image: url(assets/img/fondo.jpg)">
-      <div class="overlay-mf"></div>
+    </section>
+
+    <section class="section section--alt" id="contact">
       <div class="container">
-        <div class="row">
-          <div class="col-md-12">
-            <div class="testimonials-slider swiper" data-aos="fade-up" data-aos-delay="100">
-              <div class="swiper-wrapper">
-                <div class="swiper-slide">
-                  <div class="testimonial-box">
-                    <div class="author-test">
-                      <img src="assets/img/sara.png" alt="" class="rounded-circle b-shadow-a">
-                      <span class="author">Sara Henriquez</span>
-                    </div>
-                    <div class="content-test">
-                      <p class="description lead">
-                        Matías demuestra sus aptitudes dentro de la informática con dedicación y compromiso como nadie. Además de hacer el ambiente laboral más que grato, reconoce los problemas dando soluciones acertadas, en especial cuando se trata de momentos críticos dentro de los proyectos. Tiene las ganas de buscar soluciones por si mismo sin tener que indicárselo, lo cual, en momentos de urgencia de requiere mucho. Agradezco todo lo que Matías realiza en el proyecto en conjunto, ya que sin el, no podríamos tener un proyecto tan bien realizado como lo es Wonder RP.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-                <div class="swiper-slide">
-                  <div class="testimonial-box">
-                    <div class="author-test">
-                      <img src="assets/img/leyent.png" alt="" class="rounded-circle b-shadow-a">
-                      <span class="author">Leyent Msk</span>
-                    </div>
-                    <div class="content-test">
-                    <p class="description lead">
-                        Soon...
-                      </p>
-                    </div>
-                  </div>
-                </div>
-                <div class="swiper-slide">
-                  <div class="testimonial-box">
-                    <div class="author-test">
-                      <img src="assets/img/bito.png" alt="" class="rounded-circle b-shadow-a">
-                      <span class="author">Bitoneke</span>
-                    </div>
-                    <div class="content-test">
-                    <p class="description lead">
-                        Soon...
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="swiper-pagination"></div>
-            </div>
+        <h2 class="section__title fade-up" data-es="Contacto" data-en="Contact" data-pt="Contato">Contacto</h2>
+        <div class="contact fade-up">
+          <p class="contact__text"
+            data-es="Siempre abierto a proyectos desafiantes, colaboraciones o conversaciones técnicas."
+            data-en="Always open to challenging projects, collaborations, or technical conversations."
+            data-pt="Sempre aberto a projetos desafiadores, colaborações ou conversas técnicas.">Siempre abierto a
+            proyectos desafiantes, colaboraciones o conversaciones técnicas.</p>
+          <a href="mailto:matiaspalma2594@gmail.com" class="contact__email">matiaspalma2594@gmail.com</a>
+          <div class="contact__links">
+            <a href="https://www.linkedin.com/in/matiaspalmac/" target="_blank" rel="noopener noreferrer"
+              class="contact__social" aria-label="LinkedIn">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+            </a>
+            <a href="https://github.com/matiaspalmac" target="_blank" rel="noopener noreferrer" class="contact__social"
+              aria-label="GitHub">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+              </svg>
+            </a>
           </div>
         </div>
       </div>
-    </div>
+    </section>
   </main>
-  <footer>
+
+  <footer class="footer">
     <div class="container">
-      <div class="row">
-        <div class="col-sm-12">
-          <div class="copyright-box">
-            <p class="copyright">&copy; Copyright <strong>ParkMatias</strong>. All Rights Reserved</p>
-            <div class="credits">
-              Designed by <a href="https://www.linkedin.com/in/iparkmatias">ParkMatias</a>
-            </div>
-          </div>
-        </div>
-      </div>
+      <p>&copy; 2026 Matias Palma<span class="accent">.</span> <span data-es="Todos los derechos reservados"
+          data-en="All rights reserved" data-pt="Todos os direitos reservados">Todos los derechos reservados</span>.</p>
     </div>
   </footer>
-  <div id="preloader"></div>
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
 
   <script src="assets/js/main.js"></script>
 </body>
+
 </html>
